@@ -95,6 +95,27 @@ Structured Q&A pairs for RAG pipeline evaluation and fine-tuning.
 | policy_ref | Policy section reference |
 | risk_level | High / Medium / Low |
 | suggested_action | Recommended next action |
+## Project Structure
+banking_ai_project_3/
+│
+├── venv/
+│
+├── data/
+│   ├── raw/
+│   │   ├── support_tickets/
+│   │   ├── transactions/
+│   │   ├── qa_pairs/
+│   │   └── policies/
+│   │
+│   └── processed/
+│
+├── banking_ai/
+│   └── bankai/
+│       └── __init__.py
+│
+├── requirements.txt
+│
+└── stage1_data_integration.py
 
 ## Recommended Usage
 
