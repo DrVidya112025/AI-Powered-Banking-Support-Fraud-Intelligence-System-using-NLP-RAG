@@ -17,10 +17,18 @@ banking-support-intelligence/
 │   ├── 03_RAG_Implementation.ipynb
 │   ├── 04_LangChain_Implementation.ipynb
 │   └── 05_Fraud_Detection.ipynb
-└── data/                                   # Not included
+└── Raw data/                                   # Not included
     ├── 01_support_tickets.csv
     ├── 02_transactions.csv
     ├── 04_qa_pairs.json
+    ├── fraud_handling_policy.txt
+    ├── kyc_policy.txt
+    ├── loan_processing_policy.txt
+    └── refund_dispute_policy.txt
+└── Processed Data/
+    ├── 01_support_tickets_cleaned..csv
+    ├── 02_transactions_cleaned.csv
+    ├── 04_qa_pairs_cleaned.json
     ├── fraud_handling_policy.txt
     ├── kyc_policy.txt
     ├── loan_processing_policy.txt
