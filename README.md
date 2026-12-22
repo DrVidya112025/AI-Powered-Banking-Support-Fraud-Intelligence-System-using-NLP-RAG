@@ -7,7 +7,7 @@ A Streamlit app  reads a customer query, works out intent, sentiment and risk, r
 Arrange the folder like this:
 
 ```text
-banking-support-intelligence/
+Streamlit/
 ├── app.py                                  # Streamlit dashboard
 ├── requirements.txt                        # Packages for the dashboard
 ├── README.md
@@ -17,7 +17,7 @@ banking-support-intelligence/
 │   ├── 03_RAG_Implementation.ipynb
 │   ├── 04_LangChain_Implementation.ipynb
 │   └── 05_Fraud_Detection.ipynb
-└── Raw data/                                   # Not included
+└── Raw Data/                                   # Not included
     ├── 01_support_tickets.csv
     ├── 02_transactions.csv
     ├── 04_qa_pairs.json
