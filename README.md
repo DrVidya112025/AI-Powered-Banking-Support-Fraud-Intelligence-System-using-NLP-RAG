@@ -1,6 +1,6 @@
-# Banking Support & Fraud Intelligence Dashboard
+# AI-Powered Banking Support & Fraud Intelligence System using NLP + RAG
 
-A Streamlit app that reads a customer query, works out intent, sentiment and risk, retrieves related policies and past cases, drafts a reply and suggests actions. It also scores transactions for fraud.
+A Streamlit app  reads a customer query, works out intent, sentiment and risk, retrieves related policies and past cases, drafts a reply and suggests actions. It also scores transactions for fraud.
 
 ## Project structure
 
@@ -27,11 +27,7 @@ banking-support-intelligence/
     └── refund_dispute_policy.txt
 ```
 
-The app does not import the notebooks. It contains its own copy of the logic it needs, so a change in a notebook does not change the app.
-
 ## Notebooks
-
-Each notebook loads the data itself, so they can be run separately. The numbers below are from their saved outputs.
 
 | Notebook | What it does | Main result |
 |---|---|---|
@@ -77,7 +73,7 @@ The first run downloads the embedding model, so it needs internet access.
 
 ## Data
 
-The data files are not included. These seven are required:
+The seven data files are required:
 
 - `01_support_tickets.csv`
 - `02_transactions.csv`
