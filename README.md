@@ -8,6 +8,7 @@ Arrange the folder like this:
 
 ```text
 Streamlit/
+├── dashboard.py
 ├── app.py                                  # Streamlit dashboard
 ├── requirements.txt                        # Packages for the dashboard
 ├── README.md
