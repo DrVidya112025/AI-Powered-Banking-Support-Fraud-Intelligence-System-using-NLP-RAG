@@ -1,0 +1,10 @@
+streamlit>=1.50
+pandas
+numpy
+scikit-learn
+plotly
+faiss-cpu
+sentence-transformers
+requests
+# optional
+# xgboost
