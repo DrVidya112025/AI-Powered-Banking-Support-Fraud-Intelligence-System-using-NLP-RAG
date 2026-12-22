@@ -1,0 +1,30 @@
+ACCOUNT ACCESS POLICY
+Synthetic project policy - for demonstration only.
+
+1. SCOPE
+This document describes procedures for customers who cannot
+access internet or mobile banking.
+
+2. LOGIN FAILURE AND ACCOUNT LOCKOUT
+2.1 Internet banking access may be temporarily suspended
+after three consecutive unsuccessful login attempts.
+
+2.2 Customers should use the approved PIN or password reset
+process to regain access.
+
+3. ACCESS RECOVERY METHODS
+3.1 Customers may generate a new IPIN through an eligible ATM.
+
+3.2 Customers may contact the bank's IVR helpline and follow
+the identity verification process.
+
+3.3 Customers may visit a bank branch with valid identity
+documents for assistance.
+
+4. CREDENTIAL SECURITY
+Customers must not share their PIN, password, OTP or other
+authentication credentials with anyone.
+
+5. ACCESS RESTORATION
+Access may be restored after successful credential reset
+and required identity verification.

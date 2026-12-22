@@ -1,0 +1,36 @@
+ACCOUNT OPENING POLICY
+Synthetic project policy - for demonstration only.
+
+1. SCOPE
+This document describes the illustrative procedure for
+opening a joint bank account.
+
+2. JOINT ACCOUNT APPLICATION
+Two or more eligible applicants may apply for a joint
+account, subject to bank verification requirements.
+
+3. DOCUMENT CHECKLIST
+Applicants should provide the identity and address
+documents required by the bank's applicable process.
+The illustrative QA example refers to PAN, Aadhaar and
+passport-size photographs.
+
+4. BRANCH VISIT AND VERIFICATION
+Applicants may be required to visit a branch for document
+verification, application completion and consent.
+
+5. ACCOUNT OPERATING INSTRUCTIONS
+Applicants may select an available operating instruction,
+subject to bank approval.
+
+Examples include:
+- Either or Survivor
+- Former or Survivor
+- Jointly
+
+6. PROCESSING
+The application is processed after the required documents,
+verification and approvals are completed.
+
+The illustrative QA example mentions a processing period
+of 1-2 working days. Actual processing time may vary.

@@ -1,0 +1,33 @@
+STANDARD ACCOUNT OPERATIONS POLICY
+Synthetic project policy - for demonstration only.
+
+1. SCOPE
+This document describes general account servicing and
+salary-credit enquiries.
+
+2. DELAYED SALARY CREDIT
+2.1 Salary credit delays may occur because of employer
+payroll processing schedules or bank holidays.
+
+2.2 Customers should first confirm with their employer's
+HR or payroll department whether the salary payment
+has been processed.
+
+2.3 If the employer confirms that payment was processed
+but the amount has not been credited by the expected
+end of the business day, the customer may raise a
+bank complaint.
+
+3. TRANSACTION TRACE
+3.1 The bank support team may request transaction details
+to trace a delayed NEFT or RTGS payment.
+
+3.2 Customers should provide the available transaction
+reference, payment date and amount.
+
+3.3 The support team should escalate unresolved payment
+tracing requests through the appropriate operations team.
+
+4. CUSTOMER COMMUNICATION
+Customers should be informed about the complaint reference
+and the next steps for tracking the enquiry.
