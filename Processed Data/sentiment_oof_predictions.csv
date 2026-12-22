@@ -1,0 +1,57 @@
+query_text,actual_sentiment,predicted_sentiment
+I can't complete video KYC — the link keeps failing,Frustrated,Neutral
+I can't link my Aadhaar due to name mismatch,Confused,Frustrated
+I forgot my ATM PIN and can't reset it online,Confused,Neutral
+"I found a duplicate charge of ₹1,500 on my statement",Neutral,Urgent
+"I found a duplicate charge of ₹2,000 on my statement",Urgent,Frustrated
+"I found a duplicate charge of ₹25,000 on my statement",Frustrated,Anxious
+"I found a duplicate charge of ₹7,500 on my statement",Urgent,Neutral
+I found a duplicate charge of ₹999 on my statement,Anxious,Urgent
+"I got a message that ₹1,500 was debited but I didn't shop",Angry,Confused
+"I got a message that ₹15,000 was debited but I didn't shop",Neutral,Confused
+"I got a message that ₹25,000 was debited but I didn't shop",Confused,Neutral
+"I got a message that ₹3,500 was debited but I didn't shop",Confused,Angry
+"I got a message that ₹7,500 was debited but I didn't shop",Urgent,Confused
+I need to close my account but there are pending charges,Frustrated,Anxious
+I need to update my mobile number for KYC,Anxious,Frustrated
+"I never signed up for this subscription but ₹25,000 is charged monthly",Frustrated,Urgent
+"I never signed up for this subscription but ₹5,000 is charged monthly",Urgent,Frustrated
+I never signed up for this subscription but ₹500 is charged monthly,Angry,Frustrated
+I received an OTP but never requested it,Urgent,Confused
+"I see a transaction of ₹25,000 I didn't make on 24-Dec-2023",Neutral,Frustrated
+"I see a transaction of ₹25,000 I didn't make on 24-Jan-2023",Frustrated,Neutral
+I see a transaction of ₹500 I didn't make on 16-Sep-2023,Neutral,Urgent
+I see a transaction of ₹999 I didn't make on 16-May-2023,Confused,Urgent
+I see a transaction of ₹999 I didn't make on 25-Apr-2023,Urgent,Confused
+I want to add my wife as a joint account holder,Anxious,Neutral
+I want to foreclose my car loan,Neutral,Anxious
+I want to restructure my loan due to job loss,Neutral,Neutral
+I'm unable to login to my net banking account,Anxious,Neutral
+Interest rate on my loan seems higher than agreed,Angry,Neutral
+My EMI was deducted twice this month,Confused,Angry
+My NRI account KYC is expiring next month,Angry,Anxious
+My PAN verification is failing on net banking,Neutral,Anxious
+My account is frozen because of KYC but I submitted documents,Anxious,Neutral
+My account is showing negative balance but I didn't overdraw,Urgent,Anxious
+"My card was charged ₹15,000 by an unknown merchant",Angry,Anxious
+"My card was charged ₹25,000 by an unknown merchant",Anxious,Frustrated
+My card was charged ₹999 by an unknown merchant,Frustrated,Anxious
+My cheque was returned even though I had sufficient balance,Confused,Confused
+My company account KYC documents were submitted but account is still restricted,Neutral,Anxious
+My fixed deposit matured but amount not credited,Neutral,Anxious
+My loan top-up request has been pending for 2 weeks,Confused,Frustrated
+My personal loan was approved but I haven't received the amount,Frustrated,Neutral
+My salary credit is delayed by 3 days,Anxious,Neutral
+"There's an ATM withdrawal of ₹15,000 from Hyderabad but I'm in Chandigarh",Neutral,Neutral
+"There's an ATM withdrawal of ₹2,000 from Hyderabad but I'm in Jaipur",Urgent,Neutral
+"There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad",Confused,Angry
+There's an ATM withdrawal of ₹500 from Hyderabad but I'm in Ahmedabad,Angry,Neutral
+"There's an ATM withdrawal of ₹7,500 from Hyderabad but I'm in Chandigarh",Neutral,Angry
+What is the status of my home loan application #TKT128276?,Neutral,Urgent
+What is the status of my home loan application #TKT497519?,Anxious,Neutral
+What is the status of my home loan application #TKT593152?,Urgent,Anxious
+What is the status of my home loan application #TKT904150?,Anxious,Confused
+What is the status of my home loan application #TKT979995?,Confused,Anxious
+Why is my KYC showing as incomplete even after Aadhaar update?,Frustrated,Confused
+Why is my account marked as dormant?,Urgent,Anxious
+Why was my NEFT transfer delayed?,Confused,Urgent

@@ -1,0 +1,115 @@
+﻿chunk_id,source,chunk_number,section,text,word_count
+0,account_access_policy.txt,1,Document Overview,"Document Overview
+ACCOUNT ACCESS POLICY Synthetic project policy - for demonstration only.",12
+1,account_access_policy.txt,1,1. SCOPE,"1. SCOPE
+This document describes procedures for customers who cannot access internet or mobile banking.",15
+2,account_access_policy.txt,1,2. LOGIN FAILURE AND ACCOUNT LOCKOUT,"2. LOGIN FAILURE AND ACCOUNT LOCKOUT
+2.1 Internet banking access may be temporarily suspended after three consecutive unsuccessful login attempts. 2.2 Customers should use the approved PIN or password reset process to regain access.",34
+3,account_access_policy.txt,1,3. ACCESS RECOVERY METHODS,"3. ACCESS RECOVERY METHODS
+3.1 Customers may generate a new IPIN through an eligible ATM. 3.2 Customers may contact the bank's IVR helpline and follow the identity verification process. 3.3 Customers may visit a bank branch with valid identity documents for assistance.",42
+4,account_access_policy.txt,1,4. CREDENTIAL SECURITY,"4. CREDENTIAL SECURITY
+Customers must not share their PIN, password, OTP or other authentication credentials with anyone.",17
+5,account_access_policy.txt,1,5. ACCESS RESTORATION,"5. ACCESS RESTORATION
+Access may be restored after successful credential reset and required identity verification.",15
+6,account_opening_policy.txt,1,Document Overview,"Document Overview
+ACCOUNT OPENING POLICY Synthetic project policy - for demonstration only.",12
+7,account_opening_policy.txt,1,1. SCOPE,"1. SCOPE
+This document describes the illustrative procedure for opening a joint bank account.",14
+8,account_opening_policy.txt,1,2. JOINT ACCOUNT APPLICATION,"2. JOINT ACCOUNT APPLICATION
+Two or more eligible applicants may apply for a joint account, subject to bank verification requirements.",20
+9,account_opening_policy.txt,1,3. DOCUMENT CHECKLIST,"3. DOCUMENT CHECKLIST
+Applicants should provide the identity and address documents required by the bank's applicable process. The illustrative QA example refers to PAN, Aadhaar and passport-size photographs.",28
+10,account_opening_policy.txt,1,4. BRANCH VISIT AND VERIFICATION,"4. BRANCH VISIT AND VERIFICATION
+Applicants may be required to visit a branch for document verification, application completion and consent.",20
+11,account_opening_policy.txt,1,5. ACCOUNT OPERATING INSTRUCTIONS,"5. ACCOUNT OPERATING INSTRUCTIONS
+Applicants may select an available operating instruction, subject to bank approval. Examples include: - Either or Survivor - Former or Survivor - Jointly",27
+12,account_opening_policy.txt,1,6. PROCESSING,"6. PROCESSING
+The application is processed after the required documents, verification and approvals are completed. The illustrative QA example mentions a processing period of 1-2 working days. Actual processing time may vary.",32
+13,fraud_handling_policy.txt,1,Document Overview,"Document Overview
+FRAUD HANDLING POLICY — RETAIL BANKING Version 3.2 | Effective: 01-Jan-2024 Issuing Authority: Chief Risk Officer",18
+14,fraud_handling_policy.txt,1,1. SCOPE,"1. SCOPE
+This policy applies to all unauthorized transactions, card fraud, UPI fraud, net banking fraud, and identity theft cases reported by retail banking customers.",25
+15,fraud_handling_policy.txt,1,2. DEFINITIONS,"2. DEFINITIONS
+2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder. 2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM. 2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card. 2.4 Account Takeover: Unauthorized access to customer banking credentials.",51
+16,fraud_handling_policy.txt,1,3. CUSTOMER REPORTING PROCESS,"3. CUSTOMER REPORTING PROCESS
+3.1 Customers must report unauthorized transactions within 72 hours via: - Toll-free helpline: 1800-XXX-XXXX (24x7) - Mobile banking application → Report Fraud - Nearest branch - Written complaint to nodal officer 3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction. 3.3 For delay of 4-7 days: Customer liability limited to ₹10,000. 3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation.",73
+17,fraud_handling_policy.txt,1,4. BANK RESPONSE SLA,"4. BANK RESPONSE SLA
+4.1 Acknowledgement: Within 1 working hour of complaint. 4.2 Card/Account Block: Immediately on customer request, within 30 minutes. 4.3 Provisional Credit: Within 10 working days for CNP fraud. 4.4 Investigation completion: 30-45 working days. 4.5 Final Resolution: Refund or rejection notice within 45 working days.",49
+18,fraud_handling_policy.txt,1,5. RISK CLASSIFICATION,"5. RISK CLASSIFICATION
+HIGH RISK — Immediate escalation required: - Transaction amount > ₹50,000 - Multiple fraudulent transactions - Suspected SIM swap or phishing - Cross-border fraudulent transactions - Account takeover attempt MEDIUM RISK — Senior agent review: - Transaction amount ₹10,000–₹50,000 - Single unauthorized recurring charge - Merchant dispute LOW RISK — Standard agent handling: - Transaction amount < ₹10,000 - Suspected duplicate charge - Subscription dispute",68
+19,fraud_handling_policy.txt,1,6. MANDATORY ACTIONS FOR HIGH-RISK CASES,"6. MANDATORY ACTIONS FOR HIGH-RISK CASES
+6.1 Block all payment instruments immediately. 6.2 Reset net banking and mobile banking credentials. 6.3 Notify fraud risk team within 1 hour. 6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L. 6.5 Preserve all logs and transaction records for 7 years. 6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud.",62
+20,fraud_handling_policy.txt,1,7. CHARGEBACK PROCESS,"7. CHARGEBACK PROCESS
+7.1 First Presentment: Bank sends dispute to merchant's acquirer. 7.2 Merchant Response: Merchant has 30 days to respond. 7.3 Pre-Arbitration: If merchant rejects, bank files pre-arbitration. 7.4 Arbitration: Final resolution by card network (Visa/Mastercard/RuPay).",37
+21,fraud_handling_policy.txt,1,8. CUSTOMER COMMUNICATION STANDARDS,"8. CUSTOMER COMMUNICATION STANDARDS
+8.1 Acknowledge within 1 working hour. 8.2 Provide unique complaint reference number. 8.3 Update customer every 7 days on investigation progress. 8.4 Never ask customer to share OTP, PIN, or CVV over phone or email. 8.5 Use empathetic language; customer is a victim.",47
+22,fraud_handling_policy.txt,1,9. REGULATORY COMPLIANCE,"9. REGULATORY COMPLIANCE
+9.1 RBI Master Direction on Limiting Liability of Customers (2017) applies. 9.2 All fraud cases > ₹1 crore to be reported to RBI within 24 hours. 9.3 Quarterly fraud MIS to be submitted to Board Risk Committee.",40
+23,fraud_handling_policy.txt,1,10. SUSPICIOUS OTP AND UNAUTHORIZED DIGITAL TRANSACTIONS,"10. SUSPICIOUS OTP AND UNAUTHORIZED DIGITAL TRANSACTIONS
+10.1 An OTP received without a customer-initiated transaction may indicate a suspected fraud attempt or unauthorized attempt to access the customer's account. 10.2 Customers must never share an OTP, PIN or password with callers, messages, emails or unknown persons. 10.3 If an unauthorized transaction occurs after an OTP is received or disclosed, the case must be treated as a suspected digital banking fraud complaint. 10.4 The customer should report the incident immediately through the approved bank reporting channel. 10.5 The fraud support team should record the transaction details, complaint reference, time of reporting and available incident information. 10.6 Account or payment access may be restricted according to the bank's approved security procedure and customer request. The case must be escalated to the fraud team. 10.7 The investigation should examine the transaction, authentication events and available evidence. 10.8 Refund or liability decisions must be made after investigation under applicable law and",157
+24,fraud_handling_policy.txt,2,10. SUSPICIOUS OTP AND UNAUTHORIZED DIGITAL TRANSACTIONS,"10. SUSPICIOUS OTP AND UNAUTHORIZED DIGITAL TRANSACTIONS
+to the fraud team. 10.7 The investigation should examine the transaction, authentication events and available evidence. 10.8 Refund or liability decisions must be made after investigation under applicable law and the bank's approved terms. A refund must not be guaranteed before the investigation is completed.",52
+25,kyc_policy.txt,1,Document Overview,"Document Overview
+KYC & AML POLICY — CUSTOMER DUE DILIGENCE Version 5.1 | Effective: 01-Apr-2024 Issuing Authority: Chief Compliance Officer",20
+26,kyc_policy.txt,1,1. REGULATORY FRAMEWORK,"1. REGULATORY FRAMEWORK
+This policy is governed by: - Prevention of Money Laundering Act (PMLA) 2002 - RBI Master Direction on KYC (2016, updated 2023) - FATF Recommendations - Foreign Exchange Management Act (FEMA) 1999",35
+27,kyc_policy.txt,1,2. CUSTOMER IDENTIFICATION REQUIREMENTS,"2. CUSTOMER IDENTIFICATION REQUIREMENTS
+2.1 Officially Valid Documents (OVDs) for Individuals: - Aadhaar (mandatory for resident Indians) - Passport - Driving Licence - Voter's Identity Card - NREGA Job Card - PAN Card (for financial transactions > ₹50,000) 2.2 Documents for Non-Individuals (Companies/Firms): - Certificate of Incorporation - Memorandum and Articles of Association - Board Resolution - PAN of entity and all directors/partners - Proof of registered office address",69
+28,kyc_policy.txt,1,3. KYC CATEGORIES,"3. KYC CATEGORIES
+3.1 Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L. 3.2 Full KYC: Mandatory for all other accounts. Requires OVD + photograph. 3.3 Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers.",39
+29,kyc_policy.txt,1,4. PERIODIC KYC REVIEW,"4. PERIODIC KYC REVIEW
+4.1 High Risk customers: Every 2 years 4.2 Medium Risk customers: Every 8 years 4.3 Low Risk customers: Every 10 years 4.4 NRI accounts: Annual review mandatory 4.5 Dormant accounts: Full KYC on reactivation",38
+30,kyc_policy.txt,1,5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP),"5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)
+5.1 Customer must be physically present for live video interaction. 5.2 Liveliness check mandatory — static image not accepted. 5.3 Facial match with OVD photograph to be conducted. 5.4 Agent must verify document details live on screen. 5.5 Session to be recorded and stored for 5 years. 5.6 Geolocation of customer to be captured during V-CIP.",62
+31,kyc_policy.txt,1,6. CONSEQUENCES OF NON-COMPLIANCE,"6. CONSEQUENCES OF NON-COMPLIANCE
+6.1 Account to be restricted: No credits/debits above ₹10,000. 6.2 Freeze after 6 months of pending KYC. 6.3 Account closure after 12 months if KYC not completed. 6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND).",39
+32,kyc_policy.txt,1,7. CUSTOMER RIGHTS,"7. CUSTOMER RIGHTS
+7.1 Right to be informed of KYC requirements at account opening. 7.2 Right to update KYC information at any branch. 7.3 Right to appeal account freeze decision within 30 days. 7.4 Right to receive a copy of submitted documents.",42
+33,kyc_policy.txt,1,8. STAFF OBLIGATIONS,"8. STAFF OBLIGATIONS
+8.1 Never photocopy OVDs without customer consent. 8.2 Mask Aadhaar number (last 4 digits only) in records. 8.3 Report suspicious customers to Compliance immediately. 8.4 Maintain customer confidentiality as per IT Act 2000.",36
+34,kyc_policy.txt,1,9. NAME MISMATCH AND CUSTOMER IDENTITY RECORD CORRECTION,"9. NAME MISMATCH AND CUSTOMER IDENTITY RECORD CORRECTION
+9.1 A difference between the name recorded in bank account information and the name shown on an identity document must be reviewed before changing customer records. 9.2 The customer should be guided to contact the bank through an approved branch or customer-service channel. 9.3 The bank should verify the customer's identity using the applicable identity verification procedure and accepted supporting documents. 9.4 If the discrepancy is caused by a spelling error or an outdated customer record, the customer may request correction through the bank's approved record-update process. 9.5 If the identity document itself requires correction, the customer should be guided to the relevant issuing authority before requesting a corresponding bank update. 9.6 Customer identity information must not be changed without the required verification and approval. 9.7 The support team should record the request and communicate the next steps to the customer.",149
+35,loan_processing_policy.txt,1,Document Overview,"Document Overview
+RETAIL LOAN PROCESSING POLICY Version 4.0 | Effective: 01-Jan-2024 Issuing Authority: Head of Retail Credit",17
+36,loan_processing_policy.txt,1,1. LOAN PRODUCT CATEGORIES,"1. LOAN PRODUCT CATEGORIES
+1.1 Home Loan: Up to ₹5 crore, tenure up to 30 years, LTV max 80% 1.2 Personal Loan: Up to ₹30L, tenure up to 5 years, unsecured 1.3 Car Loan: Up to ₹50L, tenure up to 7 years, vehicle as collateral 1.4 Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study 1.5 Business Loan: Up to ₹2 crore, secured/unsecured, tenure up to 7 years",70
+37,loan_processing_policy.txt,1,2. ELIGIBILITY CRITERIA,"2. ELIGIBILITY CRITERIA
+2.1 Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed) 2.2 Minimum CIBIL Score: - Home Loan: 700 - Personal Loan: 720 - Car Loan: 680 - Business Loan: 700 2.3 Minimum Income: - Salaried: ₹25,000/month net take-home - Self-employed: ₹3L annual net profit (ITR-based) 2.4 Employment stability: Minimum 2 years with current employer (salaried)",64
+38,loan_processing_policy.txt,1,3. DOCUMENT CHECKLIST,"3. DOCUMENT CHECKLIST
+3.1 Common documents (all loans): - KYC documents (Aadhaar + PAN) - Last 6-month bank statement - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed) - Loan application form 3.2 Additional (Home Loan): - Property documents, Title deed, Sale agreement - NOC from builder/society - Approved building plan 3.3 Additional (Business Loan): - GST returns (last 2 years) - Audited balance sheet - Business continuity proof (min 3 years)",74
+39,loan_processing_policy.txt,1,4. PROCESSING TIMELINE,"4. PROCESSING TIMELINE
+4.1 Personal Loan (pre-approved): Same day disbursement 4.2 Personal Loan (standard): 3-5 working days 4.3 Home Loan: 15-21 working days (subject to legal/technical verification) 4.4 Car Loan: 2-3 working days after delivery challan 4.5 Business Loan: 7-10 working days",42
+40,loan_processing_policy.txt,1,"5. INTEREST RATES (Indicative, subject to RBI policy)","5. INTEREST RATES (Indicative, subject to RBI policy)
+5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR) 5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile) 5.3 Car Loan: 8.75% – 11% p.a. 5.4 Education Loan: 8.5% – 12% p.a. 5.5 Business Loan: 11% – 16% p.a.",51
+41,loan_processing_policy.txt,1,6. REJECTION REASONS & CUSTOMER COMMUNICATION,"6. REJECTION REASONS & CUSTOMER COMMUNICATION
+6.1 Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months. 6.2 Insufficient income: Advise add co-applicant or opt for lower loan amount. 6.3 Document deficiency: Provide specific document list; customer can reapply within 30 days. 6.4 Negative credit history: Advise seek credit counselling; wait 12 months. 6.5 All rejection letters must be issued within 3 working days of decision.",70
+42,loan_processing_policy.txt,1,7. FORECLOSURE & PART-PREPAYMENT,"7. FORECLOSURE & PART-PREPAYMENT
+7.1 Floating rate loans: No foreclosure charges (as per RBI directive). 7.2 Fixed rate personal loans: 2% of outstanding principal. 7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year. 7.4 No-dues certificate: Issued within 7 working days of final payment.",44
+43,loan_processing_policy.txt,1,8. GRIEVANCE REDRESSAL,"8. GRIEVANCE REDRESSAL
+8.1 Level 1: Branch manager — resolution within 5 working days. 8.2 Level 2: Nodal Officer — resolution within 15 working days. 8.3 Level 3: Banking Ombudsman — if unresolved within 30 days.",36
+44,loan_processing_policy.txt,1,9. REJECTED LOAN APPLICATION - CUSTOMER GUIDANCE,"9. REJECTED LOAN APPLICATION - CUSTOMER GUIDANCE
+9.1 A customer whose loan application is rejected may request information about the reason for the decision. 9.2 Possible reasons include low credit score, insufficient income, existing repayment obligations, incomplete documents or an adverse credit history. 9.3 The support team should explain the applicable rejection reason using the recorded decision information. 9.4 Where documents are incomplete, the customer may be guided to submit the required documents through the approved application process. 9.5 Where eligibility requirements are not met, the customer may review their financial information and consider applying again when eligible. 9.6 Reconsideration or reapplication is subject to the bank's applicable eligibility checks and approval process. Approval must never be guaranteed.",118
+45,refund_dispute_policy.txt,1,Document Overview,"Document Overview
+REFUND & DISPUTE RESOLUTION POLICY Version 2.3 | Effective: 15-Mar-2024 Issuing Authority: Head of Customer Experience",18
+46,refund_dispute_policy.txt,1,1. SCOPE,"1. SCOPE
+This policy covers disputes related to: - Failed transactions (amount debited, not credited to beneficiary) - Duplicate charges - Merchant disputes (goods/services not received) - ATM cash-not-dispensed complaints - UPI failure reversals",34
+47,refund_dispute_policy.txt,1,2. AUTO-REVERSAL TIMELINES (RBI Mandate),"2. AUTO-REVERSAL TIMELINES (RBI Mandate)
+2.1 UPI failed transactions: Auto-reversal within T+1 business day 2.2 IMPS failed transactions: Auto-reversal within T+1 business day 2.3 NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day 2.4 Card declined transactions: Immediate (no amount deducted) 2.5 ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)",57
+48,refund_dispute_policy.txt,1,3. MERCHANT DISPUTE PROCESS,"3. MERCHANT DISPUTE PROCESS
+3.1 Customer raises dispute within 30 days of transaction. 3.2 Bank raises chargeback with card network within 5 days. 3.3 Provisional credit within 10 working days (amounts > ₹1,000). 3.4 If merchant provides valid proof: Chargeback rejected, provisional credit reversed. 3.5 Final resolution within 45 working days.",51
+49,refund_dispute_policy.txt,1,4. REFUND MODES,"4. REFUND MODES
+4.1 Original payment mode preferred (card refund to card, UPI to source account). 4.2 NEFT if original mode unavailable. 4.3 Cheque in exceptional cases (account closed, etc.). 4.4 No cash refunds above ₹2,000.",36
+50,refund_dispute_policy.txt,1,5. ESCALATION MATRIX,"5. ESCALATION MATRIX
+5.1 Frontline Agent: Handle standard disputes (< ₹10,000, < 30 days old). 5.2 Senior Agent: Disputes ₹10,000–₹1,00,000 or > 30 days. 5.3 Nodal Officer: > ₹1,00,000 or unresolved after 15 days. 5.4 Grievance Redressal Officer: Legal notices, media complaints, ombudsman cases.",44
+51,refund_dispute_policy.txt,1,6. CUSTOMER COMPENSATION,"6. CUSTOMER COMPENSATION
+6.1 If ATM delay > 5 days: ₹100 per day credited automatically. 6.2 If bank error causes loss: Full amount + 2% per annum interest from transaction date. 6.3 NEFT/RTGS wrong credit (bank error): Full refund within 2 working days. 6.4 NACH mandate wrong debit: Refund + ₹500 compensation per incident.",54
+52,standard_account_operations_policy.txt,1,Document Overview,"Document Overview
+STANDARD ACCOUNT OPERATIONS POLICY Synthetic project policy - for demonstration only.",13
+53,standard_account_operations_policy.txt,1,1. SCOPE,"1. SCOPE
+This document describes general account servicing and salary-credit enquiries.",11
+54,standard_account_operations_policy.txt,1,2. DELAYED SALARY CREDIT,"2. DELAYED SALARY CREDIT
+2.1 Salary credit delays may occur because of employer payroll processing schedules or bank holidays. 2.2 Customers should first confirm with their employer's HR or payroll department whether the salary payment has been processed. 2.3 If the employer confirms that payment was processed but the amount has not been credited by the expected end of the business day, the customer may raise a bank complaint.",69
+55,standard_account_operations_policy.txt,1,3. TRANSACTION TRACE,"3. TRANSACTION TRACE
+3.1 The bank support team may request transaction details to trace a delayed NEFT or RTGS payment. 3.2 Customers should provide the available transaction reference, payment date and amount. 3.3 The support team should escalate unresolved payment tracing requests through the appropriate operations team.",47
+56,standard_account_operations_policy.txt,1,4. CUSTOMER COMMUNICATION,"4. CUSTOMER COMMUNICATION
+Customers should be informed about the complaint reference and the next steps for tracking the enquiry.",19

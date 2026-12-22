@@ -1,0 +1,67 @@
+query_text,ticket_count,majority_count,majority_sentiments,is_tie,agreement
+Can I get an education loan for my child?,5,1,"Neutral, Angry, Anxious, Frustrated, Urgent",True,0.2
+I applied for a business loan 3 weeks ago and heard nothing,5,2,"Anxious, Angry",True,0.4
+I can't complete video KYC — the link keeps failing,5,4,Frustrated,False,0.8
+I can't link my Aadhaar due to name mismatch,5,3,Confused,False,0.6
+I can't see my recent transactions in the app,5,2,"Neutral, Frustrated",True,0.4
+I forgot my ATM PIN and can't reset it online,5,2,Confused,False,0.4
+"I found a duplicate charge of ₹1,500 on my statement",1,1,Neutral,False,1.0
+"I found a duplicate charge of ₹2,000 on my statement",1,1,Urgent,False,1.0
+"I found a duplicate charge of ₹25,000 on my statement",1,1,Frustrated,False,1.0
+"I found a duplicate charge of ₹7,500 on my statement",1,1,Urgent,False,1.0
+I found a duplicate charge of ₹999 on my statement,1,1,Anxious,False,1.0
+"I got a message that ₹1,500 was debited but I didn't shop",1,1,Angry,False,1.0
+"I got a message that ₹15,000 was debited but I didn't shop",1,1,Neutral,False,1.0
+"I got a message that ₹25,000 was debited but I didn't shop",1,1,Confused,False,1.0
+"I got a message that ₹3,500 was debited but I didn't shop",1,1,Confused,False,1.0
+"I got a message that ₹7,500 was debited but I didn't shop",1,1,Urgent,False,1.0
+I need to close my account but there are pending charges,5,2,Frustrated,False,0.4
+I need to update my mobile number for KYC,5,2,Anxious,False,0.4
+"I never signed up for this subscription but ₹25,000 is charged monthly",1,1,Frustrated,False,1.0
+"I never signed up for this subscription but ₹5,000 is charged monthly",1,1,Urgent,False,1.0
+I never signed up for this subscription but ₹500 is charged monthly,1,1,Angry,False,1.0
+I never signed up for this subscription but ₹999 is charged monthly,2,1,"Angry, Confused",True,0.5
+I received an OTP but never requested it,5,2,Urgent,False,0.4
+"I see a transaction of ₹25,000 I didn't make on 24-Dec-2023",1,1,Neutral,False,1.0
+"I see a transaction of ₹25,000 I didn't make on 24-Jan-2023",1,1,Frustrated,False,1.0
+I see a transaction of ₹500 I didn't make on 16-Sep-2023,1,1,Neutral,False,1.0
+I see a transaction of ₹999 I didn't make on 16-May-2023,1,1,Confused,False,1.0
+I see a transaction of ₹999 I didn't make on 25-Apr-2023,1,1,Urgent,False,1.0
+I updated my address but KYC is still showing old address,5,2,"Neutral, Confused",True,0.4
+I want to add my wife as a joint account holder,5,2,Anxious,False,0.4
+I want to foreclose my car loan,5,2,Neutral,False,0.4
+I want to restructure my loan due to job loss,5,2,Neutral,False,0.4
+I'm unable to login to my net banking account,5,3,Anxious,False,0.6
+Interest rate on my loan seems higher than agreed,5,3,Angry,False,0.6
+Multiple small transactions from my account I don't recognize,5,2,"Anxious, Neutral",True,0.4
+My EMI was deducted twice this month,5,2,Confused,False,0.4
+My NRI account KYC is expiring next month,5,2,Angry,False,0.4
+My PAN verification is failing on net banking,5,2,Neutral,False,0.4
+My UPI ID was used to transfer money without my consent,5,2,"Urgent, Angry",True,0.4
+My account is frozen because of KYC but I submitted documents,5,2,Anxious,False,0.4
+My account is showing negative balance but I didn't overdraw,5,4,Urgent,False,0.8
+"My card was charged ₹15,000 by an unknown merchant",1,1,Angry,False,1.0
+"My card was charged ₹25,000 by an unknown merchant",1,1,Anxious,False,1.0
+My card was charged ₹500 by an unknown merchant,2,1,"Confused, Frustrated",True,0.5
+My card was charged ₹999 by an unknown merchant,1,1,Frustrated,False,1.0
+My cheque was returned even though I had sufficient balance,5,4,Confused,False,0.8
+My company account KYC documents were submitted but account is still restricted,5,2,Neutral,False,0.4
+My fixed deposit matured but amount not credited,5,2,Neutral,False,0.4
+My loan top-up request has been pending for 2 weeks,5,2,Confused,False,0.4
+My personal loan was approved but I haven't received the amount,5,3,Frustrated,False,0.6
+My salary credit is delayed by 3 days,5,3,Anxious,False,0.6
+Someone used my credit card online without my knowledge,5,2,"Anxious, Angry",True,0.4
+"There's an ATM withdrawal of ₹15,000 from Hyderabad but I'm in Chandigarh",1,1,Neutral,False,1.0
+"There's an ATM withdrawal of ₹2,000 from Hyderabad but I'm in Jaipur",1,1,Urgent,False,1.0
+"There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad",1,1,Confused,False,1.0
+There's an ATM withdrawal of ₹500 from Hyderabad but I'm in Ahmedabad,1,1,Angry,False,1.0
+"There's an ATM withdrawal of ₹7,500 from Hyderabad but I'm in Chandigarh",1,1,Neutral,False,1.0
+What is the status of my home loan application #TKT128276?,1,1,Neutral,False,1.0
+What is the status of my home loan application #TKT497519?,1,1,Anxious,False,1.0
+What is the status of my home loan application #TKT593152?,1,1,Urgent,False,1.0
+What is the status of my home loan application #TKT904150?,1,1,Anxious,False,1.0
+What is the status of my home loan application #TKT979995?,1,1,Confused,False,1.0
+Why is my KYC showing as incomplete even after Aadhaar update?,5,3,Frustrated,False,0.6
+Why is my account marked as dormant?,5,2,Urgent,False,0.4
+Why was my NEFT transfer delayed?,5,3,Confused,False,0.6
+Why was my loan application rejected?,5,2,"Urgent, Anxious",True,0.4
